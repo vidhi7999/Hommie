@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:gray ;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 50px;
+}
+
+.converter {
+  margin-top: 20px;
+}
+
+input, select, button {
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  cursor: pointer;
+
+}
+
+#result {
+  margin-top: 20px;
+}
